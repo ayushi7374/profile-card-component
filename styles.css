@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900");
+
+:root {
+  --light-blue: hsl(185, 75%, 39%);
+  --navy-blue: hsl(229, 23%, 23%);
+  --dark-grey: hsl(227, 10%, 46%);
+  --light-grey: hsl(225, 10%, 92%);
+  --normal-text: 400;
+  --bold-text: 700;
+}
+html {
+  font-size: 18px;
+}
+
+body {
+  font-family: "Kumbh Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url("assets/bg-pattern-bottom.svg"),
+    url("assets/bg-pattern-top.svg");
+
+  background-repeat: no-repeat, no-repeat;
+  background-position: calc(100% + 150px) calc(100% + 90vh),
+    calc(0% - 220px) calc(0% - 72vh);
+
+  background-color: var(--light-blue);
+}
+.card {
+  width: 320px;
+  background-color: white;
+  background-image: url("assets/bg-pattern-card.svg");
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  text-align: center;
+}
+img {
+  border-radius: 50%;
+  width: 4rem;
+  height: 4rem;
+  border-style: solid;
+  border-color: white;
+  border-width: 4px;
+}
+.main-content {
+  margin-top: 5.5rem;
+}
+.name-display {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: baseline;
+  column-gap: 10px;
+}
+
+h1 {
+  font-size: 1rem;
+  font-weight: var(--bold-text);
+  color: var(--navy-blue);
+  margin-bottom: 0px;
+}
+span {
+  font-size: 0.9rem;
+  font-weight: var(--normal-text);
+  color: var(--dark-grey);
+}
+h2 {
+  font-size: 0.8rem;
+  font-weight: var(--normal-text);
+  color: var(--dark-grey);
+  margin-top: 5px;
+}
+.stats-display {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 4px 10px 10px 10px;
+  border-top-style: solid;
+  border-width: 1px;
+  border-color: var(--light-grey);
+  margin-top: 22px;
+}
+.stats-row {
+  display: flex;
+  flex-direction: column;
+}
+h3 {
+  font-size: 0.9rem;
+  color: var(--navy-blue);
+  font-weight: var(--bold-text);
+  margin-bottom: 0;
+}
+p {
+  font-size: 0.5rem;
+  color: var(--dark-grey);
+  font-weight: var(--normal-text);
+  margin-top: 4px;
+  letter-spacing: 1px;
+}
+@media (max-width: 420px) {
+  body {
+    background-size: contain, contain;
+    background-position: calc(100% + 200px) calc(100% + 10vh),
+      calc(0% - 200px) calc(0% - 20vh);
+  }
+}
